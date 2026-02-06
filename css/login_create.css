@@ -113,7 +113,7 @@ body {
 }
 
 .login_pole:hover label {
-    color: #5f817a;
+    color: #f8d891;
     transform: scale(1.12);
 }
 
@@ -257,7 +257,7 @@ label {
 
 .login_main:has(.login_form:hover) .login_title{
     transform: scale(1.08);
-    color: #647aa3;
+    color: #5f817a;
 }
 
 @media (max-width: 360px) {
