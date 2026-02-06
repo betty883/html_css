@@ -1,0 +1,31 @@
+.button_std {
+    background-color: #3b5750;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    font-size: large;   
+    border: none;
+    border-radius: 5px;
+    box-shadow: #323432 0px 0px 5px;
+    width: 100%;
+    max-width: 300px;
+    margin: auto;
+    transition: all 0.3s ease-out;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: inherit;
+}
+
+.button_std:hover {
+    background-color: #5f817a;
+    transition: all 0.3s ease;
+    transform: scale(1.1);
+}
+
+.button_std:active {
+  background-color: #5f817a;
+  box-shadow: 0 3px #292727;
+  transform: translateY(2px);
+}

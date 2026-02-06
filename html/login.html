@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/fonts.css">
+    <link rel="stylesheet" href="/css/login.css">
+    <link rel="stylesheet" href="/css/btns.css" class="btns">
+    <meta name="author" content="BRD">
+    <title>Login</title>
+</head>
+<body class="login_main_view">
+    <div class="container">
+        <div class="auth_block">   
+        <div class="login_main">
+            <div class="login_title_div">
+                <img src="/images/logo_white.png" alt="logo.png" class="login_logo  ">
+                <div class="login_hint">
+                    <hr/>
+                </div>
+                <div class="title_wrapper">
+                    <div class="login_title">
+                        <h1>Login</h1>
+                    </div>
+                </div>
+            </div>
+                <form action="login.html" method="post" class="login_form">
+                    <div id="email_label" class="login_pole">
+                        <label for="email_input">Email:</label>
+                        <input type="email" id="email_input" name="email" placeholder="  Введите email" required>
+                    </div>
+
+                    <div id="password_label" class="login_pole">
+                        <label for="password_input">Password:</label>
+                        <input type="password" id="password_input" name="password" placeholder="  Введите пароль" required>
+                    </div>
+
+                    <div>
+                        
+                    </div>
+                <hr width="100%" />
+                <div class="btns">
+                    <input type="checkbox" id="remember_me" name="remember_me" class="remember_me">
+                    <label for="remember_me" class="login_remember">Remember me</label><br><br>
+                    <input type="submit" value="Login" class="button_std">
+                </div>
+            </form>
+             </div>
+            <div class="login_create">
+                <span class="login_create_text">Don't have an account? <br> </span>
+                <a href="login_create.html" class="login_create_link">Create one</a>
+                <hr width="50%" />
+                <a href="#" class="send">Forgot password?</a>
+                <hr width="100%" />
+            <div class="login_footer">
+                    <span class="login_footer_text">© 2026 Tetrix Foundation. All rights reserved.</span>
+            </div>
+        </div>  
+        </div>
+    </div>
+</body>
+</html>

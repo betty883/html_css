@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no">
     <link rel="stylesheet" href="/css/login_create.css">
     <link rel="stylesheet" href="/css/fonts.css">
     <meta name="author" content="BRD">
@@ -21,26 +21,28 @@
                 <span class="login_title">Sign Up</span>
                 <hr width="40%" />
             </div>
-            <div id="username_label" class="login_pole">
-                <label for="username_label">Username:</label>
-                <h6 class="login_hint">*Имя отображается в системе</h6>
-                <input type="text" id="username_label" name="username" placeholder="  Введите имя" required><br><br>
-            </div>
+            <div class="login_poles">
+                <div id="username_label" class="login_pole">
+                    <label for="username_input">Username:</label>
+                    <h6 class="login_hint">*Имя отображается в системе</h6>
+                    <input type="text" id="username_input" name="username" placeholder="  Введите имя" required><br><br>
+                </div>
 
-            <div id="email_label" class="login_pole">
-                <label for="email_label">Email:</label>
-                <input type="email" id="email_label" name="email" placeholder="  Введите email" required><br><br>
-            </div>
+                <div id="email_label" class="login_pole">
+                    <label for="email_input">Email:</label>
+                    <input class="email_pole" type="email" id="email_input" name="email" placeholder="  Введите email" required><br><br>
+                </div>
 
-            <div id="password_label" class="login_pole">
-                <label for="password_label">Password:</label>
-                <h6 class="login_hint">*Минимальная длина пароля - 8 символов</h6>
-                <input type="password" id="password_label" name="password" placeholder="  Введите пароль" required><br><br>
-            </div>
+                <div id="password_label" class="login_pole password_pole">
+                    <label for="password_input">Password:</label>
+                    <h6 class="login_hint">*Минимальная длина пароля - 8 символов</h6>
+                    <input class="password_pole" type="password" id="password_input" name="password" placeholder="  Введите пароль" required><br><br>
+                </div>
 
-            <div id="confirm_password_label" class="login_pole">
-                <label for="confirm_password_label">Confirm password:</label>
-                <input type="password" id="confirm_password_label" name="confirm_password" placeholder="  Подтвердите пароль" required><br><br>
+                <div id="confirm_password_label" class="login_pole">
+                    <label for="confirm_password_input">Confirm password:</label>
+                    <input type="password" id="confirm_password_input" name="confirm_password" placeholder="  Подтвердите пароль" required><br><br>
+                </div>
             </div>
 
             <div>
@@ -51,7 +53,7 @@
 
         </form>
         <div class="login_back">
-                <a href="../html/index.html" class="login_back_text">Back</a> <br><br>
+                <a href="../html/login.html" class="login_back_text">Back</a> <br><br>
         </div>
        <hr width="100%" />
        <div class="login_footer">
