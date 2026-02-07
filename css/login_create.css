@@ -211,7 +211,7 @@ label {
     display: flex;
     justify-content: center;
     align-items: center;
-    margin: 0px;
+    gap: 10px;
 }
 
 .login_back_text:hover {
@@ -219,7 +219,7 @@ label {
 }
 
 .login_back_text {
-    background-color: #1e2021;
+    background-color: #252525;
     color: #fff;
 }
 
