@@ -1,5 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
 
+.body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    width: 100%;
+    margin-top: 5%;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto; 
+}
 
 .login_main, .login_form, .login_title {
   font-family: "Urbanist", sans-serif;
@@ -28,7 +40,6 @@ body {
     justify-content: center; 
     align-items: center;    
     min-height: 100dvh;
-    display: grid;   
     width: 100%;
     margin-top: 5%;
     margin-bottom: auto;
@@ -168,6 +179,9 @@ body {
     width: min(420px, 100%);
     max-width: 100%;
     min-width: 0;
+    gap : 20px;
+    display: flex;
+    flex-direction: column;
 }
 
 .login_button {
@@ -187,6 +201,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+    gap : 20px;
     font-family: inherit;
 }
 
@@ -250,7 +265,7 @@ label {
 }
 
 .login_main .login_title{
-    display: inline-block;                 /* чтобы transform ощущался */
+    display: inline-block;             
     transition: transform .5s ease, color .5s ease;
     transform-origin: center;
 }

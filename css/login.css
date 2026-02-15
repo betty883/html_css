@@ -34,9 +34,6 @@
     margin-bottom: 0px;
     padding: 0px 0px 20px 0px;
     display: inline-block;
-    /* display: flex;
-    align-items: center;
-    justify-content: center; */
 }
 
 .title_wrapper{
@@ -87,6 +84,7 @@
 
 .login_pole label {
     text-align: left;
+    padding-bottom: 5px;
 }
 
 
@@ -259,7 +257,7 @@
 .btns{
   display: flex;
   flex-direction: column;
-  align-items: center;   /* или stretch, если кнопка на всю ширину */
-  gap: 14px;             /* расстояние между чекбоксом и кнопкой */
+  align-items: center;   
+  gap: 14px;
   width: 100%;
 }

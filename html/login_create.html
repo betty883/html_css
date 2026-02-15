@@ -10,7 +10,7 @@
 </head>
 
 <body>
-    <div class="login_main">
+    <section class="login_main">
         <div class="login_title_div">
             <img src="/images/logo_white.png" alt="logo.png" class="login_logo">
         </div>
@@ -26,6 +26,11 @@
                     <label for="username_input">Username:</label>
                     <h6 class="login_hint">*Имя отображается в системе</h6>
                     <input type="text" id="username_input" name="username" placeholder="  Введите имя" required><br><br>
+                </div>
+
+                <div id="pprefix" class="login_pole">
+                    <label for="pprefix">Prefix:</label>
+                    <input class="email_pole" type="text" id="id_pprefix" name="prefix" placeholder="  Введите prefix" required><br><br>
                 </div>
 
                 <div id="email_label" class="login_pole">
@@ -44,11 +49,6 @@
                     <input type="password" id="confirm_password_input" name="confirm_password" placeholder="  Подтвердите пароль" required><br><br>
                 </div>
             </div>
-
-            <div>
-                <br><br>
-            </div>
-
                 <input type="submit" value="Create Account" class="login_button">
 
         </form>
@@ -62,7 +62,7 @@
             <span class="login_footer_text">Terms of Service</span> -->
 
        </div>
-    </div>
+    </section>
 </body>
 
 </html>
